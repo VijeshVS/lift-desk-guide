@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Electric standing desk · Buildwise</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+</head>
+<body>
+<header>
+<button id="brand" title="Assembly overview"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><path fill="#0a846b" d="M18 1 34 10 18 19 2 10Z"/><path fill="#075a50" d="M2 13 16.5 21.2V35L2 26.6z"/><path fill="#16aa86" d="M34 13 19.5 21.2V35L34 26.6Z"/><path fill="white" d="M10 5.5 26 14.5 23.1 16.2 7 7.2z"/></svg>Buildwise</button>
+<span class="caption">Assembly guide</span>
+<nav><button id="parts" title="Parts list"><i data-i="box"></i><span>Parts list</span></button><button id="manual" title="Manual"><i data-i="book"></i><span>Manual</span></button><button id="help" aria-label="Help" title="Help"><i data-i="help"></i></button></nav>
+</header>
+<main>
+<section id="stage" aria-label="3D assembly viewer">
+<canvas id="scene" tabindex="0" aria-label="Desk model. Drag or use arrow keys to rotate. Pinch or use plus and minus to zoom."></canvas>
+<div id="labels"></div>
+<div id="modes" class="float"></div>
+<button id="expand" class="float" title="Expand view" aria-label="Expand view"></button>
+<div id="bottom">
+<div id="bar" class="float">
+<button id="minus" title="Zoom out" aria-label="Zoom out"><i data-i="minus"></i></button>
+<button id="plus" title="Zoom in" aria-label="Zoom in"><i data-i="plus"></i></button>
+<b></b>
+<button id="reset" title="Reset view" aria-label="Reset view"><i data-i="reset"></i></button>
+<button id="tags" title="Part labels" aria-label="Part labels"><i data-i="tag"></i></button>
+<button id="turn" title="Auto-rotate" aria-label="Auto-rotate"><i data-i="orbit"></i></button>
+</div>
+<div id="hint"><i data-i="drag"></i> Drag to rotate <em></em><i data-i="mouse"></i> Scroll to zoom</div>
+<div id="player" class="float" hidden><button id="play"></button><input id="time" type="range" min="0" max="1000" value="0" aria-label="Assembly animation"><button id="speed" title="Playback speed">1×</button></div>
+</div>
+</section>
+<aside><div id="top"></div><div id="body"></div><footer></footer></aside>
+</main>
+<dialog><div id="dtop"><h2></h2><button id="close" aria-label="Close"><i data-i="close"></i></button></div><div id="dcontent"></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
